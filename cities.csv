@@ -1,0 +1,131 @@
+SourceCity,SourceCountry,DestCity,DestCountry,DistanceKM
+New York,United States,London,United Kingdom,5567
+New York,United States,Paris,France,5837
+New York,United States,Los Angeles,United States,3936
+New York,United States,Chicago,United States,1146
+New York,United States,Miami,United States,1757
+London,United Kingdom,Paris,France,344
+London,United Kingdom,Berlin,Germany,930
+London,United Kingdom,Rome,Italy,1433
+London,United Kingdom,Madrid,Spain,1263
+London,United Kingdom,Amsterdam,Netherlands,357
+Paris,France,Berlin,Germany,878
+Paris,France,Rome,Italy,1106
+Paris,France,Madrid,Spain,1053
+Paris,France,Amsterdam,Netherlands,430
+Paris,France,Zurich,Switzerland,489
+Berlin,Germany,Rome,Italy,1184
+Berlin,Germany,Madrid,Spain,1869
+Berlin,Germany,Amsterdam,Netherlands,575
+Berlin,Germany,Vienna,Austria,524
+Berlin,Germany,Prague,Czech Republic,280
+Rome,Italy,Madrid,Spain,1363
+Rome,Italy,Amsterdam,Netherlands,1297
+Rome,Italy,Vienna,Austria,765
+Rome,Italy,Athens,Greece,1050
+Rome,Italy,Istanbul,Turkey,1375
+Madrid,Spain,Amsterdam,Netherlands,1481
+Madrid,Spain,Zurich,Switzerland,1240
+Madrid,Spain,Lisbon,Portugal,502
+Madrid,Spain,Barcelona,Spain,504
+Madrid,Spain,Seville,Spain,390
+Amsterdam,Netherlands,Zurich,Switzerland,615
+Amsterdam,Netherlands,Vienna,Austria,937
+Amsterdam,Netherlands,Prague,Czech Republic,710
+Amsterdam,Netherlands,Brussels,Belgium,173
+Amsterdam,Netherlands,Copenhagen,Denmark,620
+Zurich,Switzerland,Vienna,Austria,593
+Zurich,Switzerland,Prague,Czech Republic,676
+Zurich,Switzerland,Brussels,Belgium,491
+Zurich,Switzerland,Milan,Italy,218
+Zurich,Switzerland,Geneva,Switzerland,231
+Vienna,Austria,Prague,Czech Republic,278
+Vienna,Austria,Budapest,Hungary,214
+Vienna,Austria,Bratislava,Slovakia,55
+Vienna,Austria,Zagreb,Croatia,268
+Vienna,Austria,Venice,Italy,435
+Prague,Czech Republic,Budapest,Hungary,444
+Prague,Czech Republic,Bratislava,Slovakia,291
+Prague,Czech Republic,Brussels,Belgium,717
+Prague,Czech Republic,Copenhagen,Denmark,635
+Prague,Czech Republic,Warsaw,Poland,517
+Athens,Greece,Istanbul,Turkey,563
+Athens,Greece,Sofia,Bulgaria,531
+Athens,Greece,Bucharest,Romania,745
+Athens,Greece,Cairo,Egypt,1110
+Athens,Greece,Larnaca,Cyprus,929
+Istanbul,Turkey,Sofia,Bulgaria,502
+Istanbul,Turkey,Bucharest,Romania,445
+Istanbul,Turkey,Ankara,Turkey,351
+Istanbul,Turkey,Izmir,Turkey,328
+Istanbul,Turkey,Tbilisi,Georgia,1334
+Chicago,United States,Los Angeles,United States,2805
+Chicago,United States,Miami,United States,1919
+Chicago,United States,Houston,United States,1515
+Chicago,United States,Denver,United States,1420
+Chicago,United States,Dallas,United States,1290
+Los Angeles,United States,San Francisco,United States,559
+Los Angeles,United States,Las Vegas,United States,368
+Los Angeles,United States,Seattle,United States,1545
+Los Angeles,United States,Denver,United States,1335
+Los Angeles,United States,Phoenix,United States,574
+Miami,United States,Houston,United States,1554
+Miami,United States,Dallas,United States,1793
+Miami,United States,Atlanta,United States,964
+Miami,United States,Washington,United States,1480
+Miami,United States,Boston,United States,2025
+Dallas,United States,Houston,United States,362
+Dallas,United States,Denver,United States,1063
+Dallas,United States,Atlanta,United States,1172
+Dallas,United States,Washington,United States,1908
+Dallas,United States,San Francisco,United States,2351
+Houston,United States,Denver,United States,1419
+Houston,United States,Phoenix,United States,1640
+Houston,United States,Seattle,United States,3020
+Houston,United States,San Francisco,United States,2639
+Houston,United States,New Orleans,United States,511
+Denver,United States,Phoenix,United States,945
+Denver,United States,Seattle,United States,1649
+Denver,United States,San Francisco,United States,1551
+Denver,United States,Las Vegas,United States,1015
+Denver,United States,Minneapolis,United States,1113
+San Francisco,United States,Seattle,United States,1093
+San Francisco,United States,Las Vegas,United States,670
+San Francisco,United States,Phoenix,United States,1048
+San Francisco,United States,Portland,United States,885
+San Francisco,United States,San Diego,United States,737
+Seattle,United States,Portland,United States,234
+Seattle,United States,Vancouver,Canada,195
+Seattle,United States,Calgary,Canada,712
+Seattle,United States,Minneapolis,United States,2245
+Seattle,United States,Anchorage,United States,2335
+Boston,United States,Washington,United States,633
+Boston,United States,Newark,United States,322
+Boston,United States,Philadelphia,United States,436
+Boston,United States,Atlanta,United States,1502
+Boston,United States,Toronto,Canada,713
+Washington,United States,Newark,United States,328
+Washington,United States,Philadelphia,United States,199
+Washington,United States,Atlanta,United States,877
+Washington,United States,Detroit,United States,634
+Washington,United States,Toronto,Canada,563
+Atlanta,United States,Detroit,United States,977
+Atlanta,United States,Minneapolis,United States,1462
+Atlanta,United States,Orlando,United States,646
+Atlanta,United States,Charlotte,United States,365
+Atlanta,United States,Nashville,United States,345
+Toronto,Canada,Montreal,Canada,507
+Toronto,Canada,Ottawa,Canada,361
+Toronto,Canada,Vancouver,Canada,3359
+Toronto,Canada,Winnipeg,Canada,1510
+Toronto,Canada,Calgary,Canada,2704
+Montreal,Canada,Ottawa,Canada,152
+Montreal,Canada,Quebec City,Canada,233
+Montreal,Canada,Halifax,Canada,787
+Montreal,Canada,Vancouver,Canada,3684
+Montreal,Canada,Calgary,Canada,3016
+Vancouver,Canada,Calgary,Canada,675
+Vancouver,Canada,Edmonton,Canada,822
+Vancouver,Canada,Winnipeg,Canada,1872
+Vancouver,Canada,Seattle,United States,195
+Vancouver,Canada,San Francisco,United States,1277

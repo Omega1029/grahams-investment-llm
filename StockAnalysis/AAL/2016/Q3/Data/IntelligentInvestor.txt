@@ -1,0 +1,10 @@
+Intelligent Investor Metrics
+==================================================
+
+Financial Metrics:
+------------------------------
+net_sales: nan
+net_income: nan
+
+MD&A Sentiment Analysis:
+------------------------------

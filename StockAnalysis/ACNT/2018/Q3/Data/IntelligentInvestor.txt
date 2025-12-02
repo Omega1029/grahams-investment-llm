@@ -1,0 +1,13 @@
+Intelligent Investor Metrics
+==================================================
+
+Financial Metrics:
+------------------------------
+net_sales: nan
+net_income: nan
+
+MD&A Sentiment Analysis:
+------------------------------
+negative: 0.9950000047683716
+neutral: 0.0010000000474974513
+positive: 0.004999999888241291

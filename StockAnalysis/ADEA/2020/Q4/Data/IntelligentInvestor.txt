@@ -1,0 +1,14 @@
+Intelligent Investor Metrics
+==================================================
+
+Financial Metrics:
+------------------------------
+revenues: 64,124.00
+net_income: 22,613.00
+eps_basic: 0.33
+eps_diluted: 0.33
+assets: 2,752,607.00
+liabilities: 1,403,140.00
+
+MD&A Sentiment Analysis:
+------------------------------
